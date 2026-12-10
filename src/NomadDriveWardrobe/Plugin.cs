@@ -24,7 +24,7 @@ namespace NomadDriveWardrobe
     {
         public const string Guid = "com.nunod87.nomaddrive.wardrobe";
         public const string Name = "Nomad Drive Wardrobe";
-        public const string Version = "0.3.1";
+        public const string Version = "0.3.2";
 
         internal static ManualLogSource Log;
         internal static Plugin Instance;

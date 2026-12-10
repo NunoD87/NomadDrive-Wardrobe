@@ -146,7 +146,7 @@ Game types are reached through reflection, so this repository contains no game f
 - [ ] Thumbnail for every part
 - [ ] Gamepad navigation check
 - [ ] Several saved presets (an Outfit and Save row was tried in v0.3.0 and removed: it did nothing useful)
-- [ ] Re-check against the 27 Oct 2026 release build
+- [x] Re-checked against Steam build 26391437 (3 Nov 2026 update): every type, method and field this plugin looks up still exists. In-game test pending.
 
 See the [open issues](https://github.com/NunoD87/NomadDrive-Wardrobe/issues) for a full list of proposed features (and known issues).
 
